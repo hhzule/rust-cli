@@ -1,0 +1,16 @@
+{
+  "todos": [
+    {
+      "id": "a4f449a1-0c87-4786-826b-973ed43f1a7e",
+      "title": "Learn rust",
+      "description": null,
+      "completed": false,
+      "priority": "medium",
+      "tags": [],
+      "created_at": "2026-04-21T10:33:38.498664459Z",
+      "completed_at": null,
+      "due_date": null
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "d74bf3a4-641d-4856-987f-0407f3b52042",
+    "title": "Buy groceries",
+    "description": null,
+    "completed": true,
+    "priority": "medium",
+    "tags": [],
+    "created_at": "2026-04-21T10:32:20.684932111Z",
+    "completed_at": "2026-04-21T10:39:26.987894542Z",
+    "due_date": null
+  },
+  {
+    "id": "24c9dbdb-58de-4064-a53d-2d5811bde5fd",
+    "title": "Learn rust",
+    "description": null,
+    "completed": false,
+    "priority": "medium",
+    "tags": [],
+    "created_at": "2026-04-21T10:34:09.224323893Z",
+    "completed_at": null,
+    "due_date": null
+  }
+]
